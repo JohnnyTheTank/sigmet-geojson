@@ -1,0 +1,153 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -89.286,
+                            31.296
+                        ],
+                        [
+                            -90.1,
+                            28.348
+                        ],
+                        [
+                            -93.959,
+                            28.286
+                        ],
+                        [
+                            -94.037,
+                            30.57
+                        ],
+                        [
+                            -92.5,
+                            31.26
+                        ],
+                        [
+                            -89.286,
+                            31.296
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 45000,
+                "altitudeHi2": 45000,
+                "movementDir": 230,
+                "movementSpd": 30,
+                "rawAirSigmet": "WSUS32 KKCI 122355\nMKCC WST 122355\nCONVECTIVE SIGMET 39C\nVALID UNTIL 0055Z\nMS LA TX AND LA TX CSTL WTRS\nFROM 50E MCB-50S LEV-120SSW LCH-50SE LFK-AEX-50E MCB\nAREA TS MOV FROM 23030KT. TOPS ABV FL450.\nREF INTL SIGMET ALFA SERIES.",
+                "validTimeTo": [
+                    "2026-12-13T00:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -95.734,
+                            29.959
+                        ],
+                        [
+                            -94.582,
+                            29.958
+                        ],
+                        [
+                            -95.51,
+                            28.052
+                        ],
+                        [
+                            -96.31,
+                            28.594
+                        ],
+                        [
+                            -95.734,
+                            29.959
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 42000,
+                "altitudeHi2": 42000,
+                "movementDir": 230,
+                "movementSpd": 25,
+                "rawAirSigmet": "WSUS32 KKCI 122355\nMKCC WST 122355\nCONVECTIVE SIGMET 40C\nVALID UNTIL 0055Z\nTX AND CSTL WTRS\nFROM 20W IAH-40E IAH-60SE PSX-10S PSX-20W IAH\nAREA TS MOV FROM 23025KT. TOPS TO FL420.",
+                "validTimeTo": [
+                    "2026-12-13T00:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.586,
+                            29.496
+                        ],
+                        [
+                            -85.223,
+                            28.706
+                        ],
+                        [
+                            -86.68,
+                            28.334
+                        ],
+                        [
+                            -87.394,
+                            29.286
+                        ],
+                        [
+                            -85.586,
+                            29.496
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 30000,
+                "altitudeHi2": 30000,
+                "movementDir": 230,
+                "movementSpd": 25,
+                "rawAirSigmet": "WSUS32 KKCI 122355\nMKCC WST 122355\nCONVECTIVE SIGMET 41C\nVALID UNTIL 0055Z\nFL CSTL WTRS\nFROM 90SW TLH-120SSW TLH-150S CEW-100SSW CEW-90SW TLH\nAREA TS MOV FROM 23025KT. TOPS TO FL300.",
+                "validTimeTo": [
+                    "2026-12-13T00:55"
+                ]
+            }
+        }
+    ],
+    "metadata": {
+        "creationTime": "2026-12-12T23:56"
+    }
+}
