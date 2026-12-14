@@ -8,24 +8,28 @@
                 "coordinates": [
                     [
                         [
-                            -85.909,
-                            41.899
+                            -79.129,
+                            42.576
                         ],
                         [
-                            -81.472,
-                            40.018
+                            -76.622,
+                            42.388
                         ],
                         [
-                            -85.716,
-                            35.146
+                            -74.54,
+                            41.07
                         ],
                         [
-                            -93.358,
-                            36.508
+                            -77.157,
+                            37.194
                         ],
                         [
-                            -85.909,
-                            41.899
+                            -83.223,
+                            39.118
+                        ],
+                        [
+                            -79.129,
+                            42.576
                         ]
                     ]
                 ]
@@ -36,15 +40,15 @@
                 "airSigmetType": "SIGMET",
                 "hazard": "TURB",
                 "severity": 5,
-                "altitudeLow1": 26000,
+                "altitudeLow1": 23000,
                 "altitudeLow2": null,
                 "altitudeHi1": null,
-                "altitudeHi2": 36000,
+                "altitudeHi2": 37000,
                 "movementDir": 180,
                 "movementSpd": 0,
-                "rawAirSigmet": "WSUS01 KKCI 140335\nBOSY WS 140335\nSIGMET YANKEE 2 VALID UNTIL 140735\nOH MO MI IL IN KY AR TN\nFROM 20ENE GIJ TO 30W AIR TO 30WNW GQO TO 40ENE RZC TO 20ENE GIJ\nOCNL SEV TURB BTN FL260 AND FL360. DUE TO WNDSHR ASSOCD WITH\nJTST. RPTD BY ACFT. CONDS CONTG BYD 0735Z.\n....",
+                "rawAirSigmet": "WSUS01 KKCI 142047\nBOSP WS 142047\nSIGMET PAPA 1 VALID UNTIL 150047\nNY NJ PA OH LE WV MD DC DE VA\nFROM 30SW BUF TO 50SSW SYR TO SAX TO 20SSE RIC TO 60WNW HNN TO\n30SW BUF\nOCNL SEV TURB BTN FL230 AND FL370. DUE TO WNDSHR ASSOCD WITH\nJTST. RPTD BY B738. CONDS CONTG BYD 0047Z.\n....",
                 "validTimeTo": [
-                    "2026-12-14T07:35"
+                    "2026-12-15T00:47"
                 ]
             }
         },
@@ -55,28 +59,28 @@
                 "coordinates": [
                     [
                         [
-                            -88.772,
-                            31.082
+                            -87.433,
+                            37.317
                         ],
                         [
-                            -87.182,
-                            29.749
+                            -86.68,
+                            36.473
                         ],
                         [
-                            -87.494,
-                            28.18
+                            -87.197,
+                            33.053
                         ],
                         [
-                            -93.11,
-                            28.31
+                            -87.788,
+                            33.218
                         ],
                         [
-                            -90.587,
-                            30.738
+                            -88.228,
+                            37.004
                         ],
                         [
-                            -88.772,
-                            31.082
+                            -87.433,
+                            37.317
                         ]
                     ]
                 ]
@@ -89,64 +93,13 @@
                 "severity": 5,
                 "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": 43000,
-                "altitudeHi2": 43000,
-                "movementDir": 240,
-                "movementSpd": 35,
-                "rawAirSigmet": "WSUS32 KKCI 140455\nMKCC WST 140455\nCONVECTIVE SIGMET 9C\nVALID UNTIL 0555Z\nAL MS LA AND FL AL MS LA CSTL WTRS\nFROM 30NW SJI-70SSW CEW-150ESE LEV-110S LCH-40ENE LSU-30NW SJI\nAREA EMBD TS MOV FROM 24035KT. TOPS TO FL430.\nREF INTL SIGMET ALFA SERIES.",
-                "validTimeTo": [
-                    "2026-12-14T05:55"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Polygon",
-                "coordinates": [
-                    [
-                        [
-                            -82.643,
-                            29.952
-                        ],
-                        [
-                            -82.333,
-                            28.04
-                        ],
-                        [
-                            -83.731,
-                            26.336
-                        ],
-                        [
-                            -87.494,
-                            28.18
-                        ],
-                        [
-                            -87.182,
-                            29.749
-                        ],
-                        [
-                            -82.643,
-                            29.952
-                        ]
-                    ]
-                ]
-            },
-            "properties": {
-                "airSigmetId": null,
-                "airportIcao": "KKCI",
-                "airSigmetType": "SIGMET",
-                "hazard": "CONVECTIVE",
-                "severity": 5,
-                "altitudeLow1": null,
-                "altitudeLow2": null,
-                "altitudeHi1": 44000,
-                "altitudeHi2": 44000,
+                "altitudeHi1": 29000,
+                "altitudeHi2": 29000,
                 "movementDir": 220,
-                "movementSpd": 35,
-                "rawAirSigmet": "WSUS31 KKCI 140455\nMKCE WST 140455\nCONVECTIVE SIGMET 9E\nVALID UNTIL 0555Z\nFL AND FL AL CSTL WTRS\nFROM 30NE CTY-20ENE PIE-90SW SRQ-150ESE LEV-70SSW CEW-30NE CTY\nAREA EMBD TS MOV FROM 22035KT. TOPS TO FL440.\nREF INTL SIGMET ALFA SERIES.",
+                "movementSpd": 45,
+                "rawAirSigmet": "WSUS32 KKCI 142155\nMKCC WST 142155\nCONVECTIVE SIGMET 52C\nVALID UNTIL 2255Z\nTN KY AL\nFROM 40SSE PXV-20N BNA-40SSW VUZ-40ESE IGB-60SSW PXV-40SSE PXV\nAREA SEV EMBD TS MOV FROM 22045KT. TOPS TO FL290.\nWIND GUSTS TO 50KT POSS.",
                 "validTimeTo": [
-                    "2026-12-14T05:55"
+                    "2026-12-14T22:55"
                 ]
             }
         },
@@ -157,79 +110,24 @@
                 "coordinates": [
                     [
                         [
-                            -90.95,
-                            35.777
+                            -75.149,
+                            36.246
                         ],
                         [
-                            -91.752,
-                            32.284
+                            -73.762,
+                            34.226
                         ],
                         [
-                            -93.652,
-                            29.668
+                            -79.418,
+                            28.617
                         ],
                         [
-                            -95.692,
-                            31.156
+                            -80.283,
+                            31.451
                         ],
                         [
-                            -93.689,
-                            35.849
-                        ],
-                        [
-                            -90.95,
-                            35.777
-                        ]
-                    ]
-                ]
-            },
-            "properties": {
-                "airSigmetId": null,
-                "airportIcao": "KKCI",
-                "airSigmetType": "SIGMET",
-                "hazard": "CONVECTIVE",
-                "severity": 5,
-                "altitudeLow1": null,
-                "altitudeLow2": null,
-                "altitudeHi1": 38000,
-                "altitudeHi2": 38000,
-                "movementDir": 250,
-                "movementSpd": 30,
-                "rawAirSigmet": "WSUS32 KKCI 140455\nMKCC WST 140455\nCONVECTIVE SIGMET 10C\nVALID UNTIL 0555Z\nLA AR TX OK AND LA CSTL WTRS\nFROM 20S ARG-20SE MLU-40SW LCH-50W LFK-40NE FSM-20S ARG\nAREA TS MOV FROM 25030KT. TOPS TO FL380.\nREF INTL SIGMET ALFA SERIES.",
-                "validTimeTo": [
-                    "2026-12-14T05:55"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Polygon",
-                "coordinates": [
-                    [
-                        [
-                            -81.51,
-                            30.34
-                        ],
-                        [
-                            -78.987,
-                            30.063
-                        ],
-                        [
-                            -76.99,
-                            28.936
-                        ],
-                        [
-                            -78.414,
-                            26.67
-                        ],
-                        [
-                            -80.49,
-                            27.68
-                        ],
-                        [
-                            -81.51,
-                            30.34
+                            -75.149,
+                            36.246
                         ]
                     ]
                 ]
@@ -244,16 +142,114 @@
                 "altitudeLow2": null,
                 "altitudeHi1": 45000,
                 "altitudeHi2": 45000,
-                "movementDir": 150,
-                "movementSpd": 15,
-                "rawAirSigmet": "WSUS31 KKCI 140455\nMKCE WST 140455\nCONVECTIVE SIGMET 10E\nVALID UNTIL 0555Z\nFL AND CSTL WTRS\nFROM CRG-120ENE OMN-200ENE TRV-90E PBI-TRV-CRG\nAREA TS MOV FROM 15015KT. TOPS ABV FL450.",
+                "movementDir": 210,
+                "movementSpd": 40,
+                "rawAirSigmet": "WSUS31 KKCI 142155\nMKCE WST 142155\nCONVECTIVE SIGMET 55E\nVALID UNTIL 2255Z\nNC AND NC FL SC GA CSTL WTRS\nFROM 50E ECG-170SE ECG-80NE TRV-60SE SAV-50E ECG\nAREA TS MOV FROM 21040KT. TOPS ABV FL450.\nREF INTL SIGMET BRAVO SERIES.",
                 "validTimeTo": [
-                    "2026-12-14T05:55"
+                    "2026-12-14T22:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -80.283,
+                            31.451
+                        ],
+                        [
+                            -79.418,
+                            28.617
+                        ],
+                        [
+                            -84.192,
+                            25.444
+                        ],
+                        [
+                            -86.68,
+                            27.503
+                        ],
+                        [
+                            -82.282,
+                            31.08
+                        ],
+                        [
+                            -80.283,
+                            31.451
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 45000,
+                "altitudeHi2": 45000,
+                "movementDir": 210,
+                "movementSpd": 45,
+                "rawAirSigmet": "WSUS31 KKCI 142155\nMKCE WST 142155\nCONVECTIVE SIGMET 56E\nVALID UNTIL 2255Z\nFL GA AND CSTL WTRS\nFROM 60SE SAV-80NE TRV-140WNW EYW-200S CEW-30SSE AMG-60SE SAV\nAREA TS MOV FROM 21045KT. TOPS ABV FL450.\nREF INTL SIGMET ALFA SERIES.",
+                "validTimeTo": [
+                    "2026-12-14T22:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -82.718,
+                            33.896
+                        ],
+                        [
+                            -82.282,
+                            31.08
+                        ],
+                        [
+                            -86.68,
+                            27.503
+                        ],
+                        [
+                            -86.868,
+                            32.406
+                        ],
+                        [
+                            -82.718,
+                            33.896
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 40000,
+                "altitudeHi2": 40000,
+                "movementDir": 210,
+                "movementSpd": 45,
+                "rawAirSigmet": "WSUS31 KKCI 142155\nMKCE WST 142155\nCONVECTIVE SIGMET 57E\nVALID UNTIL 2255Z\nFL GA AL AND FL CSTL WTRS\nFROM 30WNW IRQ-30SSE AMG-200S CEW-30WNW MGM-30WNW IRQ\nAREA SEV EMBD TS MOV FROM 21045KT. TOPS TO FL400.\nTORNADOES POSS.",
+                "validTimeTo": [
+                    "2026-12-14T22:55"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2026-12-14T04:55"
+        "creationTime": "2026-12-14T22:14"
     }
 }
