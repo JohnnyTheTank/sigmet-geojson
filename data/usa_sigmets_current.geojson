@@ -8,32 +8,24 @@
                 "coordinates": [
                     [
                         [
-                            -67.907,
-                            47.078
+                            -80.821,
+                            25.329
                         ],
                         [
-                            -67.83,
-                            45.707
+                            -80.712,
+                            24.874
                         ],
                         [
-                            -67.034,
-                            44.491
+                            -81.594,
+                            25.053
                         ],
                         [
-                            -66.932,
-                            41.238
+                            -81.8,
+                            25.422
                         ],
                         [
-                            -69.858,
-                            40.974
-                        ],
-                        [
-                            -69.223,
-                            47.076
-                        ],
-                        [
-                            -67.907,
-                            47.078
+                            -80.821,
+                            25.329
                         ]
                     ]
                 ]
@@ -42,17 +34,17 @@
                 "airSigmetId": null,
                 "airportIcao": "KKCI",
                 "airSigmetType": "SIGMET",
-                "hazard": "TURB",
+                "hazard": "CONVECTIVE",
                 "severity": 5,
                 "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": null,
-                "altitudeHi2": null,
-                "movementDir": 180,
-                "movementSpd": 0,
-                "rawAirSigmet": "WSUS01 KKCI 162231\nBOSY WS 162231\nSIGMET YANKEE 2 VALID UNTIL 170230\nME AND CSTL WTRS\nFROM 20NNE PQI TO 20S HUL TO 70SW YSJ TO 140E ACK TO 20SSE ACK TO\n50WNW PQI TO 20NNE PQI\nOCNL SEV TURB BTN 070 AND FL180. DUE TO STG LOW LVL WNDS AND\nWNDSHR ASSOCD WITH JTST. CONDS ENDG 0230Z.\n....",
+                "altitudeHi1": 32000,
+                "altitudeHi2": 32000,
+                "movementDir": 230,
+                "movementSpd": 25,
+                "rawAirSigmet": "WSUS31 KKCI 170655\nMKCE WST 170655\nCONVECTIVE SIGMET 1E\nVALID UNTIL 0755Z\nFL AND CSTL WTRS\nFROM 40SW MIA-60SSW MIA-30NNE EYW-50N EYW-40SW MIA\nAREA TS MOV FROM 23025KT. TOPS TO FL320.",
                 "validTimeTo": [
-                    "2026-12-17T02:30"
+                    "2026-12-17T07:55"
                 ]
             }
         },
@@ -63,32 +55,24 @@
                 "coordinates": [
                     [
                         [
-                            -69.451,
-                            47.136
+                            -90.38,
+                            36.304
                         ],
                         [
-                            -67.815,
-                            47.232
+                            -88.942,
+                            35.889
                         ],
                         [
-                            -67.83,
-                            45.707
+                            -89.234,
+                            34.798
                         ],
                         [
-                            -66.871,
-                            44.61
+                            -90.413,
+                            35.412
                         ],
                         [
-                            -67.3,
-                            39.13
-                        ],
-                        [
-                            -70.753,
-                            37.999
-                        ],
-                        [
-                            -69.451,
-                            47.136
+                            -90.38,
+                            36.304
                         ]
                     ]
                 ]
@@ -97,22 +81,22 @@
                 "airSigmetId": null,
                 "airportIcao": "KKCI",
                 "airSigmetType": "SIGMET",
-                "hazard": "TURB",
+                "hazard": "CONVECTIVE",
                 "severity": 5,
-                "altitudeLow1": 18000,
+                "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": null,
-                "altitudeHi2": 35000,
-                "movementDir": 180,
-                "movementSpd": 0,
-                "rawAirSigmet": "WSUS01 KKCI 162233\nBOSR WS 162233\nSIGMET ROMEO 13 VALID UNTIL 170231\nME MA AND CSTL WTRS\nFROM 60WNW PQI TO 30NNE PQI TO 20S HUL TO 60SW YSJ TO 180SE ACK\nTO 190SSE HTO TO 60WNW PQI\nOCNL SEV TURB BTN FL180 AND FL350. DUE TO WNDSHR ASSOCD WITH\nJTST. CONDS CONTG BYD 0231Z.\n....",
+                "altitudeHi1": 22000,
+                "altitudeHi2": 22000,
+                "movementDir": 240,
+                "movementSpd": 30,
+                "rawAirSigmet": "WSUS32 KKCI 170655\nMKCC WST 170655\nCONVECTIVE SIGMET 1C\nVALID UNTIL 0755Z\nTN MS MO AR\nFROM 30ENE ARG-20ESE DYR-40ESE MEM-30NW MEM-30ENE ARG\nAREA TS MOV FROM 24030KT. TOPS TO FL220.",
                 "validTimeTo": [
-                    "2026-12-17T02:31"
+                    "2026-12-17T07:55"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2026-12-17T00:51"
+        "creationTime": "2026-12-17T07:02"
     }
 }

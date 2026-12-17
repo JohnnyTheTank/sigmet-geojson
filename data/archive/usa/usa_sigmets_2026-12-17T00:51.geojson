@@ -1,0 +1,118 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -67.907,
+                            47.078
+                        ],
+                        [
+                            -67.83,
+                            45.707
+                        ],
+                        [
+                            -67.034,
+                            44.491
+                        ],
+                        [
+                            -66.932,
+                            41.238
+                        ],
+                        [
+                            -69.858,
+                            40.974
+                        ],
+                        [
+                            -69.223,
+                            47.076
+                        ],
+                        [
+                            -67.907,
+                            47.078
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "TURB",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": null,
+                "altitudeHi2": null,
+                "movementDir": 180,
+                "movementSpd": 0,
+                "rawAirSigmet": "WSUS01 KKCI 162231\nBOSY WS 162231\nSIGMET YANKEE 2 VALID UNTIL 170230\nME AND CSTL WTRS\nFROM 20NNE PQI TO 20S HUL TO 70SW YSJ TO 140E ACK TO 20SSE ACK TO\n50WNW PQI TO 20NNE PQI\nOCNL SEV TURB BTN 070 AND FL180. DUE TO STG LOW LVL WNDS AND\nWNDSHR ASSOCD WITH JTST. CONDS ENDG 0230Z.\n....",
+                "validTimeTo": [
+                    "2026-12-17T02:30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -69.451,
+                            47.136
+                        ],
+                        [
+                            -67.815,
+                            47.232
+                        ],
+                        [
+                            -67.83,
+                            45.707
+                        ],
+                        [
+                            -66.871,
+                            44.61
+                        ],
+                        [
+                            -67.3,
+                            39.13
+                        ],
+                        [
+                            -70.753,
+                            37.999
+                        ],
+                        [
+                            -69.451,
+                            47.136
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "TURB",
+                "severity": 5,
+                "altitudeLow1": 18000,
+                "altitudeLow2": null,
+                "altitudeHi1": null,
+                "altitudeHi2": 35000,
+                "movementDir": 180,
+                "movementSpd": 0,
+                "rawAirSigmet": "WSUS01 KKCI 162233\nBOSR WS 162233\nSIGMET ROMEO 13 VALID UNTIL 170231\nME MA AND CSTL WTRS\nFROM 60WNW PQI TO 30NNE PQI TO 20S HUL TO 60SW YSJ TO 180SE ACK\nTO 190SSE HTO TO 60WNW PQI\nOCNL SEV TURB BTN FL180 AND FL350. DUE TO WNDSHR ASSOCD WITH\nJTST. CONDS CONTG BYD 0231Z.\n....",
+                "validTimeTo": [
+                    "2026-12-17T02:31"
+                ]
+            }
+        }
+    ],
+    "metadata": {
+        "creationTime": "2026-12-17T00:51"
+    }
+}
